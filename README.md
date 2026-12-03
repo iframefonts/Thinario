@@ -27,8 +27,14 @@ Twitter: https://x.com/geo_chalkidis
 
 ## Changelog
 
-**17 Jun 2025. Version 1.1**
-- UPLOAD FILES
+**03 Dec 2026. Version 1.100**
+- Improved glyph outlines (fixed reversed contrast and smoothed curves)
+- Updated source (`Thinario-Sans-final.glyphs`), `OFL.txt`, and `gftools builder` config (`sources/config.yaml`)
+- Rebuilt static `OTF` and `TTF` fonts
+- Updated documentation specimen images (`THINARIO-01.png`–`THINARIO-06.png`)
+
+**17 Jan 2025. Version 1.1**
+- Initial file upload
 
 ## License
 
